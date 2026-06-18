@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Data files (too large for GitHub — upload via Streamlit sidebar)
+*.csv
+*.pkl
+*.joblib
+*.parquet
+
+# Streamlit cache & secrets
+.streamlit/secrets.toml
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
